@@ -1,0 +1,2 @@
+# newblog
+A new blog
